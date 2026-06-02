@@ -1,0 +1,504 @@
+AI is transforming modern technology.
+Machine Learning helps computers learn from data.
+Deep Learning uses neural networks.
+RAG stands for Retrieval Augmented Generation.
+Python is widely used in AI projects.
+Transformers are powerful neural network architectures.
+Embeddings convert text into vectors.
+FAISS is used for similarity search.
+LangChain helps build AI applications.
+Sentence Transformers generate semantic embeddings.
+Natural Language Processing handles human language.
+Chatbots use NLP techniques.
+Artificial Intelligence can automate tasks.
+Supervised learning uses labeled data.
+Unsupervised learning finds hidden patterns.
+Reinforcement learning learns through rewards.
+Neural networks contain layers of neurons.
+Gradient descent optimizes machine learning models.
+Loss functions measure prediction errors.
+Data preprocessing improves model quality.
+Feature engineering creates useful features.
+Classification predicts categories.
+Regression predicts numerical values.
+Clustering groups similar data points.
+Decision trees are easy to interpret.
+Random forests combine multiple decision trees.
+Support Vector Machines separate classes.
+KNN predicts using nearby points.
+Linear regression fits straight lines.
+Logistic regression handles classification.
+Cross validation improves evaluation.
+Overfitting reduces generalization.
+Underfitting causes poor learning.
+Epochs represent training cycles.
+Batch size affects training speed.
+Learning rate controls optimization.
+Activation functions add nonlinearity.
+ReLU is a common activation function.
+Sigmoid outputs probabilities.
+Softmax is used for multi-class classification.
+CNNs process image data.
+RNNs process sequential data.
+LSTMs remember long-term dependencies.
+Attention mechanisms improve context understanding.
+BERT is a transformer model.
+GPT models generate text.
+Tokenization splits text into tokens.
+Vector databases store embeddings.
+Pinecone is a cloud vector database.
+ChromaDB stores embedding vectors.
+Weaviate is another vector database.
+Cosine similarity measures semantic closeness.
+Euclidean distance measures vector distance.
+Chunking divides documents into smaller parts.
+Chunk overlap preserves context.
+Semantic search finds related information.
+Keyword search matches exact words.
+Hybrid search combines keyword and semantic search.
+Prompt engineering improves responses.
+Few-shot prompting uses examples.
+Zero-shot prompting uses instructions only.
+Fine-tuning customizes models.
+Inference generates predictions.
+Training updates model parameters.
+Datasets are collections of data.
+Big data contains massive information.
+Data science extracts insights from data.
+Pandas handles tabular data.
+NumPy supports numerical computing.
+Matplotlib creates visualizations.
+Seaborn improves statistical plots.
+Scikit-learn provides ML algorithms.
+TensorFlow builds deep learning systems.
+PyTorch is popular for AI research.
+Keras simplifies neural network building.
+OpenCV processes computer vision tasks.
+OCR extracts text from images.
+Speech recognition converts audio to text.
+Text-to-speech generates spoken audio.
+Computer vision understands images.
+Image classification identifies objects.
+Object detection locates objects.
+Segmentation separates image regions.
+GANs generate synthetic images.
+Diffusion models generate realistic art.
+Stable Diffusion creates AI images.
+Autoencoders compress data.
+Recommendation systems suggest products.
+Search engines retrieve information.
+Knowledge graphs connect entities.
+SQL manages relational databases.
+NoSQL databases handle flexible data.
+MongoDB is a document database.
+PostgreSQL is a relational database.
+APIs allow software communication.
+REST APIs use HTTP methods.
+FastAPI builds Python APIs.
+Flask is a lightweight framework.
+Django is a full-stack framework.
+Streamlit creates AI web apps.
+Gradio builds ML interfaces.
+Docker containers package applications.
+Kubernetes manages containers.
+Git tracks code changes.
+GitHub hosts repositories.
+CI/CD automates deployment.
+Cloud computing provides remote resources.
+AWS offers cloud services.
+Azure provides AI tools.
+Google Cloud supports ML infrastructure.
+Edge AI runs models locally.
+Mobile AI works on smartphones.
+IoT devices collect sensor data.
+Cybersecurity protects systems.
+Encryption secures communication.
+Authentication verifies identity.
+Authorization controls access.
+Blockchain stores immutable records.
+Smart contracts automate agreements.
+Quantum computing uses qubits.
+Ethical AI promotes fairness.
+Bias can affect AI models.
+Explainable AI improves transparency.
+Responsible AI avoids harmful outcomes.
+AI governance sets regulations.
+Data privacy protects user information.
+GDPR regulates personal data.
+Synthetic data simulates real data.
+Data augmentation expands datasets.
+Transfer learning reuses pretrained models.
+Multimodal AI handles text and images.
+Vision transformers analyze images.
+Speech models understand spoken language.
+Multilingual models support many languages.
+RLHF improves AI alignment.
+Hallucination causes incorrect AI answers.
+RAG reduces hallucinations.
+Context windows limit token processing.
+Token limits affect prompts.
+Latency measures response speed.
+Throughput measures processing capacity.
+Caching improves efficiency.
+GPU acceleration speeds computation.
+CUDA supports parallel computing.
+TPUs accelerate tensor operations.
+Distributed training scales models.
+Federated learning trains decentralized models.
+Knowledge distillation compresses models.
+Model quantization reduces size.
+Pruning removes unnecessary parameters.
+Benchmarking evaluates performance.
+Precision measures correct positives.
+Recall measures detection ability.
+F1-score balances precision and recall.
+Confusion matrices evaluate classifiers.
+ROC curves analyze classification.
+AUC measures classifier quality.
+Hyperparameters tune model behavior.
+Grid search tests parameter combinations.
+Random search explores parameter space.
+Bayesian optimization improves tuning.
+Experiment tracking records results.
+MLflow manages ML experiments.
+Weights and Biases tracks training.
+Data pipelines automate workflows.
+ETL extracts transforms and loads data.
+Data warehouses store analytics data.
+Data lakes store raw information.
+Spark processes big data.
+Hadoop supports distributed storage.
+Kafka streams real-time data.
+Airflow schedules workflows.
+Cron jobs automate tasks.
+Unix powers many servers.
+Linux is popular for AI systems.
+Command line tools improve productivity.
+Bash scripting automates operations.
+Virtual environments isolate dependencies.
+Pip installs Python packages.
+Conda manages environments.
+Jupyter notebooks support experimentation.
+VS Code is a popular editor.
+PyCharm is an IDE for Python.
+Regular expressions match patterns.
+Web scraping extracts online data.
+BeautifulSoup parses HTML.
+Selenium automates browsers.
+JSON stores structured data.
+CSV files store tabular data.
+XML stores hierarchical data.
+YAML configures applications.
+Markdown formats documents.
+PDF files contain formatted text.
+Pypdf extracts PDF content.
+OCR helps digitize scanned documents.
+Named Entity Recognition finds entities.
+Sentiment analysis detects emotions.
+Topic modeling discovers themes.
+Summarization condenses information.
+Machine translation converts languages.
+Question answering responds to queries.
+Semantic similarity compares meaning.
+Vector search retrieves relevant chunks.
+Memory enables conversational AI.
+Chat history stores previous interactions.
+Session memory tracks conversations.
+Persistent memory saves long-term data.
+Agentic AI performs autonomous actions.
+AI agents use tools.
+Planning improves agent behavior.
+Tool calling extends AI capabilities.
+Function calling connects APIs.
+Multi-agent systems coordinate tasks.
+CrewAI manages AI agents.
+AutoGen enables collaborative agents.
+LangGraph builds agent workflows.
+Workflow orchestration coordinates steps.
+Decision making uses reasoning.
+Chain-of-thought improves reasoning.
+Tree-of-thought explores possibilities.
+Self-reflection improves answers.
+Critic loops evaluate outputs.
+Synthetic feedback enhances quality.
+Evaluation metrics assess systems.
+Human feedback improves models.
+Dataset labeling creates annotations.
+Active learning selects useful samples.
+Weak supervision reduces labeling effort.
+Semi-supervised learning mixes labels.
+Self-supervised learning learns representations.
+Contrastive learning improves embeddings.
+Triplet loss trains similarity models.
+Ranking models reorder search results.
+Re-ranking improves retrieval quality.
+BM25 is a keyword ranking algorithm.
+TF-IDF measures term importance.
+Sparse vectors represent keywords.
+Dense vectors represent semantics.
+Memory networks retain information.
+Context engineering improves responses.
+Inference optimization reduces latency.
+ONNX standardizes model formats.
+TensorRT accelerates inference.
+Edge deployment reduces cloud dependence.
+Serverless functions scale automatically.
+Microservices split applications.
+Monoliths combine services together.
+Software engineering structures code.
+Unit tests validate functions.
+Integration tests check systems.
+Debugging fixes software issues.
+Logging records application events.
+Monitoring tracks performance.
+Observability improves reliability.
+DevOps automates infrastructure.
+Infrastructure as code manages servers.
+Terraform provisions cloud resources.
+Ansible automates configuration.
+Nginx serves web applications.
+Redis caches data in memory.
+Celery handles background tasks.
+RabbitMQ manages messaging.
+GraphQL queries APIs flexibly.
+OAuth secures authentication.
+JWT tokens support authorization.
+Rate limiting prevents abuse.
+Load balancing distributes traffic.
+Scalability supports growth.
+Fault tolerance handles failures.
+Backup systems protect data.
+Disaster recovery restores services.
+Data integrity ensures correctness.
+Version control manages revisions.
+Semantic versioning tracks releases.
+Documentation explains systems.
+Code reviews improve quality.
+Pair programming encourages collaboration.
+Agile development uses iterations.
+Scrum organizes teamwork.
+Kanban visualizes tasks.
+Product management guides development.
+User experience improves usability.
+Human computer interaction studies interfaces.
+Accessibility improves inclusivity.
+Responsive design adapts layouts.
+Frontend development builds interfaces.
+Backend development manages logic.
+Full-stack developers handle both.
+React builds dynamic interfaces.
+Next.js supports server rendering.
+Tailwind CSS styles components.
+JavaScript powers web interactions.
+TypeScript adds type safety.
+Node.js runs JavaScript servers.
+Express builds APIs quickly.
+C programming enables low-level control.
+Java supports enterprise systems.
+C++ powers high-performance software.
+Rust improves memory safety.
+Go simplifies concurrent programming.
+Swift develops iOS apps.
+Kotlin develops Android apps.
+PHP powers web servers.
+Ruby supports rapid development.
+Scala integrates with Spark.
+R supports statistics.
+MATLAB handles scientific computing.
+Julia accelerates numerical analysis.
+Bioinformatics analyzes biological data.
+Healthcare AI supports diagnosis.
+Finance AI detects fraud.
+Retail AI improves recommendations.
+Education AI personalizes learning.
+Autonomous vehicles use AI perception.
+Robotics combines hardware and AI.
+Industrial automation increases efficiency.
+Digital twins simulate systems.
+Smart cities use connected sensors.
+Climate modeling predicts environmental changes.
+Astronomy uses AI for discovery.
+Drug discovery benefits from AI.
+Genomics studies DNA sequences.
+Protein folding predicts structures.
+AlphaFold advanced protein prediction.
+Cyber AI detects threats.
+Fraud detection identifies suspicious activity.
+Anomaly detection finds unusual patterns.
+Time series forecasting predicts trends.
+Stock prediction uses historical data.
+Weather forecasting models atmospheric changes.
+Energy optimization reduces waste.
+Smart grids manage electricity.
+Recommendation engines personalize content.
+Social media uses engagement algorithms.
+Search ranking improves relevance.
+Ads targeting optimizes campaigns.
+Customer analytics improves retention.
+A/B testing compares strategies.
+Business intelligence supports decisions.
+KPIs measure business performance.
+Dashboards visualize metrics.
+Data storytelling communicates insights.
+Feature stores manage ML features.
+MLOps operationalizes machine learning.
+Model serving deploys predictions.
+Online learning updates continuously.
+Batch inference processes large datasets.
+Real-time inference supports instant responses.
+Cold start affects recommendations.
+Long context models process larger documents.
+Open-source AI encourages collaboration.
+Hugging Face hosts ML models.
+Model hubs distribute pretrained systems.
+Licensing controls software usage.
+Community datasets support research.
+Synthetic prompts improve training.
+Instruction tuning follows directions.
+Chat templates format conversations.
+Guardrails improve AI safety.
+Moderation filters harmful content.
+Red teaming tests vulnerabilities.
+Alignment ensures desired behavior.
+Constitutional AI uses principles.
+Sparse autoencoders analyze representations.
+Interpretability studies neural behavior.
+Embodied AI interacts physically.
+Spatial computing blends digital environments.
+AR overlays digital objects.
+VR creates immersive environments.
+Game AI controls NPC behavior.
+Procedural generation creates content.
+Simulation environments train agents.
+OpenAI Gym supports RL experiments.
+MuJoCo simulates robotics.
+Unity ML-Agents trains game agents.
+Knowledge retrieval improves QA systems.
+Document loaders import files.
+Parsers extract structured content.
+Metadata describes information.
+Indexing speeds retrieval.
+Search pipelines organize retrieval.
+Top-k retrieval selects best chunks.
+Threshold filtering removes weak matches.
+Conversational search understands follow-ups.
+Query rewriting improves retrieval.
+Search expansion adds related terms.
+Context compression shortens retrieved data.
+Map-reduce summarization handles long text.
+Hierarchical retrieval scales systems.
+Caching embeddings improves performance.
+Embedding drift affects similarity.
+Data freshness updates knowledge.
+Incremental indexing adds new data.
+Online databases synchronize information.
+Vector dimensions affect embeddings.
+Transformer layers process representations.
+Positional encoding tracks order.
+Masked language modeling predicts tokens.
+Autoregressive models generate sequential text.
+Beam search improves generation.
+Sampling increases creativity.
+Temperature controls randomness.
+Top-k sampling limits choices.
+Top-p sampling uses cumulative probability.
+Greedy decoding selects highest probability.
+Stop tokens end generation.
+Prompt templates standardize inputs.
+Instruction-following models obey commands.
+Fine-grained control improves outputs.
+Multi-turn dialogue maintains context.
+Grounded generation uses sources.
+Source attribution improves trust.
+Citation systems reference documents.
+Fact-checking validates information.
+Knowledge bases organize facts.
+Enterprise AI supports organizations.
+AI copilots assist users.
+Coding assistants generate code.
+Autocomplete speeds programming.
+Static analysis checks code.
+Linters improve style.
+Compilers translate source code.
+Interpreters execute instructions.
+Memory management allocates resources.
+Operating systems control hardware.
+Threads enable concurrency.
+Processes isolate applications.
+Networking connects systems.
+TCP ensures reliable transmission.
+UDP supports low latency.
+HTTP powers the web.
+WebSockets enable real-time communication.
+DNS resolves domain names.
+CDNs distribute content globally.
+Latency affects user experience.
+Bandwidth measures data transfer.
+Compression reduces file sizes.
+Streaming sends continuous media.
+Datacenters host cloud infrastructure.
+Green computing reduces energy usage.
+Sustainability matters in AI.
+AI literacy helps understanding.
+Critical thinking evaluates outputs.
+Research skills improve learning.
+Continuous learning builds expertise.
+Experimentation drives innovation.
+Creativity enhances problem solving.
+Collaboration accelerates progress.
+Communication explains technical ideas.
+Leadership guides teams.
+Time management improves productivity.
+Goal setting supports achievement.
+Practice strengthens programming skills.
+Projects demonstrate knowledge.
+Portfolios showcase experience.
+Interviews test understanding.
+Resume optimization improves visibility.
+ATS systems scan resumes.
+Behavioral interviews assess communication.
+Technical interviews test coding.
+Problem solving is essential in AI.
+Data structures organize information.
+Algorithms solve computational problems.
+Binary search improves efficiency.
+Sorting algorithms organize data.
+Graphs represent relationships.
+Trees structure hierarchical information.
+Hash maps enable fast lookup.
+Queues manage ordered processing.
+Stacks support recursive operations.
+Dynamic programming optimizes solutions.
+Greedy algorithms make local choices.
+Recursion solves repeated subproblems.
+Complexity analysis measures efficiency.
+Big O notation estimates scaling.
+Memory complexity measures storage usage.
+Concurrency handles multiple tasks.
+Parallelism speeds execution.
+Distributed systems coordinate machines.
+Fault-tolerant systems survive failures.
+Consensus algorithms synchronize nodes.
+Databases ensure persistent storage.
+Transactions preserve consistency.
+Indexes accelerate queries.
+Normalization reduces redundancy.
+Denormalization improves speed.
+Sharding distributes databases.
+Replication improves reliability.
+CAP theorem describes tradeoffs.
+Event-driven systems react to triggers.
+Message queues decouple services.
+Pub-sub systems broadcast events.
+Server architecture supports applications.
+AI assistants improve productivity.
+Knowledge retrieval powers chatbots.
+Conversation design improves interactions.
+UX writing clarifies interfaces.
+Accessibility supports all users.
+Data ethics guides responsible usage.
+Open research advances AI knowledge.
+Innovation shapes the future of AI.
+Yuvaraju is a student at veltech university.
+studying btech 3rd year in cse(AI&ML).
+

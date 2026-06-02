@@ -1,0 +1,14 @@
+[
+    {
+        "question": "what gpt models generate?",
+        "answer": "text"
+    },
+    {
+        "question": "what is a common activation function?",
+        "answer": "ReLU"
+    },
+    {
+        "question": "why it is used?",
+        "answer": "Python is widely used in AI projects"
+    }
+]
